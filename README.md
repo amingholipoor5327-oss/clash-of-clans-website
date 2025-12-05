@@ -53,13 +53,7 @@ Option 2 – Online (GitHub Pages)
 3. Select branch: main
 4. Save and open the provided link
 
---------------------------------------------------
-
-AUTHOR
-
-Created by: YOUR_NAME  
-For learning, practice and portfolio  
-
+ 
 --------------------------------------------------
 
 DISCLAIMER
